@@ -26,3 +26,4 @@
 ***
 
 **Diagrama de clases**
+![](https://cdn.discordapp.com/attachments/907751832942694411/913569764905996308/PathFinder.png)
